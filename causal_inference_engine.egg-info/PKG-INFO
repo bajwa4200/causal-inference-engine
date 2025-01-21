@@ -1,0 +1,26 @@
+Metadata-Version: 2.4
+Name: causal-inference-engine
+Version: 0.1.0
+Summary: Partial correlation and simple causal influence scores
+Author: Contributors
+License: MIT
+Keywords: causal,statistics
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-cov>=4.1; extra == "dev"
+Dynamic: license-file
+
+# Causal Inference Engine
+
+Computes partial correlations and ranks directed influence scores on synthetic linear systems.
